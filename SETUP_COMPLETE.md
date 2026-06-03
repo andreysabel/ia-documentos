@@ -275,7 +275,7 @@ npm run test:e2e:ui
 
 ## 📞 Contacto & Soporte
 
-**Email:** aurdaneta@itelligent.es
+**Email:** andreaysabelu@gmail.com
 
 ---
 
